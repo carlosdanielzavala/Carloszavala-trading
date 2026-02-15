@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Carlos Zavala Trading - Curso profesional de opciones binarias con mentoría personalizada.">
+    <title>Carlos Zavala Trading | Curso Opciones Binarias</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 15px;
+            background: rgba(0,0,0,0.65);
+            text-align: center;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.6em;
+            font-weight: bold;
+            background: linear-gradient(45deg, #00d4ff, #7b2cbf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero {
+            min-height: 100vh;
+            padding: 130px 20px 80px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.6em;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: 0 auto 30px;
+            line-height: 1.6;
+            color: #dddddd;
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            padding: 15px 35px;
+            background: linear-gradient(45deg, #25d366, #128c7e);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            transition: 0.3s ease;
+        }
+
+        .btn-whatsapp:hover {
+            transform: scale(1.05);
+        }
+
+        .offer {
+            background: rgba(0,0,0,0.7);
+            border-radius: 25px;
+            padding: 50px 25px;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        .offer h2 {
+            font-size: 2em;
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+
+        .price {
+            font-size: 3em;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .price span {
+            display: block;
+            font-size: 0.4em;
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        .features {
+            text-align: left;
+            max-width: 420px;
+            margin: 30px auto;
+            color: #e0e0e0;
+        }
+
+        .features li {
+            list-style: none;
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .features li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #ffd700;
+            font-weight: bold;
+        }
+
+        .btn-pago {
+            display: inline-block;
+            padding: 18px 50px;
+            background: linear-gradient(45deg, #ffd700, #ff8c00);
+            color: #000;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: bold;
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.5);
+            transition: all 0.3s ease;
+        }
+
+        .btn-pago:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(255, 215, 0, 0.7);
+        }
+
+        .legal {
+            font-size: 0.85em;
+            color: #aaaaaa;
+            margin-top: 20px;
+            line-height: 1.4;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            font-size: 0.9em;
+            color: #aaaaaa;
+            background: rgba(0,0,0,0.7);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Carlos Zavala Trading</div>
+</header>
+
+<section class="hero">
+    <h1>Domina las Opciones Binarias</h1>
+    <p>
+        Aprende a operar opciones binarias con estrategias reales, mentoría personalizada
+        y acompañamiento profesional paso a paso.
+    </p>
+
+    <a href="https://wa.me/584242256305"
+       class="btn-whatsapp"
+       target="_blank"
+       rel="noopener noreferrer">
+        💬 Hablar por WhatsApp
+    </a>
+
+    <div class="offer">
+        <h2>🚀 Acceso Completo al Curso</h2>
+
+        <div class="price">
+            <span>$97 USD</span>
+            $35 USD
+        </div>
+
+        <ul class="features">
+            <li>Curso completo de opciones binarias</li>
+            <li>Mentoría directa con Carlos Zavala</li>
+            <li>Señales de trading en tiempo real</li>
+            <li>Grupo privado de soporte</li>
+            <li>Acceso inmediato y de por vida</li>
+        </ul>
+
+        <!-- 🔴 CAMBIA ESTE LINK POR TU LINK REAL DE STRIPE -->
+        <a href="https://buy.stripe.com/REEMPLAZA_AQUI_TU_LINK"
+           class="btn-pago"
+           target="_blank"
+           rel="noopener noreferrer">
+            💳 Pagar ahora – Acceso inmediato
+        </a>
+
+        <p class="legal">
+            ⚠️ El trading implica riesgo. No se garantizan resultados.
+            Este curso es educativo.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p id="copyright"></p>
+</footer>
+
+<script>
+    document.getElementById("copyright").textContent =
+    `© ${new Date().getFullYear()} Carlos Zavala Trading. Todos los derechos reservados.`;
+</script>
+
+</body>
+  </html>
